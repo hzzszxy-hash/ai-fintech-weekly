@@ -1,372 +1,372 @@
 {
-  "fetch_date": "2026-12-07",
-  "week": "2026-W49",
+  "fetch_date": "2026-12-15",
+  "week": "2026-W50",
   "total_count": 20,
   "lookback_days": 7,
   "en_news": [
     {
-      "title": "Redberry launches liability cover for businesses using AI agents",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDgzQ2tqWllfNUFzVkxVYlVsWXpiSmpCdFBINjFodGdHeFIyOEw5ckJwVlJXSGRySHJWekZQTFdlZzFmTkxJVGY0SkJNNjVrMmJOVzZ6X1JRdEdzQ1oyN1ZKRmJZQ2dzRHBIU3Q5U1JHTnMtRlAxRjZsSDR6WF9lcjN4Z3J6VDJFVm40ZjczeXJtNW1EQ295Z01zY25EQ1NJLXlnS2kzRQ?oc=5",
-      "source": "The Paypers",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDgzQ2tqWllfNUFzVkxVYlVsWXpiSmpCdFBINjFodGdHeFIyOEw5ckJwVlJXSGRySHJWekZQTFdlZzFmTkxJVGY0SkJNNjVrMmJOVzZ6X1JRdEdzQ1oyN1ZKRmJZQ2dzRHBIU3Q5U1JHTnMtRlAxRjZsSDR6WF9lcjN4Z3J6VDJFVm40ZjczeXJtNW1EQ295Z01zY25EQ1NJLXlnS2kzRQ?oc=5\" target=\"_blank\">Redberry launches liability cover for businesses using AI agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Paypers</font>",
-      "lang": "en"
-    },
-    {
-      "title": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0ZZSWxyd3dGY0NFQmhBSk5RdVFKczQwbDJOYUxOYV9QSmRPdy1tLVVzcG56RVFHMXdzZVBGRHJNOEJFQ0VGUkEtSDVOTTZJeWRURUFhQWV1R21VLW1uNENwWDFmYjlpcEo3QUdra1kyd0lGVjZob1R4dDFoTHFKZWtQcHBKbkdTaGp3SlhfaFhBNTE5UjgxWGZxWHRYM1FCTFBuV2JPMU92c3IwZ3VfQ0VOX05sNlVpY2taZC1wYnpiOU9ZTEhOcVZUTU5fZWVGbGsyUQ?oc=5",
+      "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWxVa3U2TUt4S2dqRW9VV2ZRSU53RFhHWGtDTjhXZkxUV3JpbVRKZk1aVGN3QmJrWXl1QnYyZ1hrQ1lsaUNsTEdFaEFXUnQwSlA5V2JYdGRqbEhSMHhzdmJfd3RUQXg5TXltdmdCN0pvWkRNWmUxaWVqSURpWVdLTEQyRXdzWVREQ2FkTTZQek5OcHNCRy1oMTJlUTZlSlJyQVNPeHN3?oc=5",
       "source": "Yahoo Finance",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0ZZSWxyd3dGY0NFQmhBSk5RdVFKczQwbDJOYUxOYV9QSmRPdy1tLVVzcG56RVFHMXdzZVBGRHJNOEJFQ0VGUkEtSDVOTTZJeWRURUFhQWV1R21VLW1uNENwWDFmYjlpcEo3QUdra1kyd0lGVjZob1R4dDFoTHFKZWtQcHBKbkdTaGp3SlhfaFhBNTE5UjgxWGZxWHRYM1FCTFBuV2JPMU92c3IwZ3VfQ0VOX05sNlVpY2taZC1wYnpiOU9ZTEhOcVZUTU5fZWVGbGsyUQ?oc=5\" target=\"_blank\">Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWxVa3U2TUt4S2dqRW9VV2ZRSU53RFhHWGtDTjhXZkxUV3JpbVRKZk1aVGN3QmJrWXl1QnYyZ1hrQ1lsaUNsTEdFaEFXUnQwSlA5V2JYdGRqbEhSMHhzdmJfd3RUQXg5TXltdmdCN0pvWkRNWmUxaWVqSURpWVdLTEQyRXdzWVREQ2FkTTZQek5OcHNCRy1oMTJlUTZlSlJyQVNPeHN3?oc=5\" target=\"_blank\">AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
       "lang": "en"
     },
     {
-      "title": "What defines modern core banking? Absolute stability and constant evolution",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUJuWlUtcTJhb2V0NlhWUDF1bnQxLWdQYjNkbEpOak55NXZwRGlVb2UycWVvRmJmQTBLSkI5RnJzeGgxVE9JRmJUaDZwOXVid1lKRVJoWXZJdTZVbTcxT3ZtZjhlZzFLWnAyZVVLcDVxUXhHUlF2eENvUlpzeXpxaUhkUFFtbnZyckxaMGNUcXBoa19pcEdmYmNFMVg5ZzlEdzVsY2NBbkl3WV91bHl5VUI3ZVVBYjJnY180TWY0eUdFRGswLUhEVQ?oc=5",
+      "title": "Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3h0RS1ic1JKbzRieVNvWjhjV09DUXJpb1UtODUwdUNaMzc0UlNWbDEtVEczVy14WVpmZ1NkTWtQWDE5VV9INWxwOVpJWU9LRnZXRFBzbnpDMFVGNDg2bHZxeERqa0RPMVhEclB0Rk96NWx2eXQxdXVpa0dzZU1MOWk2cVNYR0x1UTRlaVBVNG0zTS1B?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3h0RS1ic1JKbzRieVNvWjhjV09DUXJpb1UtODUwdUNaMzc0UlNWbDEtVEczVy14WVpmZ1NkTWtQWDE5VV9INWxwOVpJWU9LRnZXRFBzbnpDMFVGNDg2bHZxeERqa0RPMVhEclB0Rk96NWx2eXQxdXVpa0dzZU1MOWk2cVNYR0x1UTRlaVBVNG0zTS1B?oc=5\" target=\"_blank\">Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "lang": "en"
+    },
+    {
+      "title": "Get Ready for Banks to Collapse, Says Godfather of AI",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjRyWlRURENraVcybFQtSlZZRDFtNEREZmt1NkhBNHQ3cFFZc1VNb1ZaRFdpaHRLUnhwMU00T1IwTmJmZW05b2ZrME9iTkRwa2dHQTBtdVZ0bHZGcFllNmZNUDNtOEVtNWM0cjY2MU5vajNGbkNId2M4aTBqWkR4bHZMd0ExVGJ3empCdUtNT0hhQ3dkcVhuSExMaw?oc=5",
+      "source": "Futurism",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjRyWlRURENraVcybFQtSlZZRDFtNEREZmt1NkhBNHQ3cFFZc1VNb1ZaRFdpaHRLUnhwMU00T1IwTmJmZW05b2ZrME9iTkRwa2dHQTBtdVZ0bHZGcFllNmZNUDNtOEVtNWM0cjY2MU5vajNGbkNId2M4aTBqWkR4bHZMd0ExVGJ3empCdUtNT0hhQ3dkcVhuSExMaw?oc=5\" target=\"_blank\">Get Ready for Banks to Collapse, Says Godfather of AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Futurism</font>",
+      "lang": "en"
+    },
+    {
+      "title": "OCC Seeks Clearer Authority to Police Banks’ Technology Vendors",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnhxYWtra1JmLU1FTUVtTk9PNzB4V2E4aUR0cV85SDVJR3hBRnZMbmJTUDlDLTYzS3B0MTI5N2pOX2hpSnV4dzlyajBQa0dOeVlNemNXNjVuUkxuSTA4bXhWb2xqRThWUGgtU0xEeEJyWjEzSHktR0JPTDdHWUhFUlB4Tm9hYlUwdVFhRDdCQWJrckxIX1hvSkdTOEdvMUU4ckhXZzYzUXhmS3pnLTlId0ducw?oc=5",
+      "source": "PYMNTS.com",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnhxYWtra1JmLU1FTUVtTk9PNzB4V2E4aUR0cV85SDVJR3hBRnZMbmJTUDlDLTYzS3B0MTI5N2pOX2hpSnV4dzlyajBQa0dOeVlNemNXNjVuUkxuSTA4bXhWb2xqRThWUGgtU0xEeEJyWjEzSHktR0JPTDdHWUhFUlB4Tm9hYlUwdVFhRDdCQWJrckxIX1hvSkdTOEdvMUU4ckhXZzYzUXhmS3pnLTlId0ducw?oc=5\" target=\"_blank\">OCC Seeks Clearer Authority to Police Banks’ Technology Vendors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PYMNTS.com</font>",
+      "lang": "en"
+    },
+    {
+      "title": "MercadoLibre's Mago AI Assistant Opens a New Fintech Growth Path",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTBTYnd2SEduWS1rdDMwRXlGVExkLU50MUpPcWFkUHlDQlB6SDZoTi10bjZWXzVJS1V4LW5ISml2YjBtVDQyeE95RDZzWDFaREVGR1dwZ3QtVnY5aE5aYm9JTXBxYkgzeGdGdlNxdGEwWC1jZjFNLUdVa1JIQjBHVGFZelpBUWdmTm84NG1jb0pvejl3TnhFdm5ER0FXU1NRYVd3?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTBTYnd2SEduWS1rdDMwRXlGVExkLU50MUpPcWFkUHlDQlB6SDZoTi10bjZWXzVJS1V4LW5ISml2YjBtVDQyeE95RDZzWDFaREVGR1dwZ3QtVnY5aE5aYm9JTXBxYkgzeGdGdlNxdGEwWC1jZjFNLUdVa1JIQjBHVGFZelpBUWdmTm84NG1jb0pvejl3TnhFdm5ER0FXU1NRYVd3?oc=5\" target=\"_blank\">MercadoLibre's Mago AI Assistant Opens a New Fintech Growth Path</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "lang": "en"
+    },
+    {
+      "title": "The AI risk your telemetry won't catch",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOU90RDlfdGtiZG43cC1YQnh4RmhPdmQwVXFkVGFXQjFMZ1FfSmJfTE1MR2hxWjJON0dGVUNBS3ZYeWFST1FCNXRDcXJENnN2WV9TcUlHMExpV3VJTmFiQ3lqNTJyZXpkTkpLUEFLYjhBQ3NndGVzQzAxaGhxX1BWZDY1U1dtY05xWlE?oc=5",
       "source": "FinTech Futures",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUJuWlUtcTJhb2V0NlhWUDF1bnQxLWdQYjNkbEpOak55NXZwRGlVb2UycWVvRmJmQTBLSkI5RnJzeGgxVE9JRmJUaDZwOXVid1lKRVJoWXZJdTZVbTcxT3ZtZjhlZzFLWnAyZVVLcDVxUXhHUlF2eENvUlpzeXpxaUhkUFFtbnZyckxaMGNUcXBoa19pcEdmYmNFMVg5ZzlEdzVsY2NBbkl3WV91bHl5VUI3ZVVBYjJnY180TWY0eUdFRGswLUhEVQ?oc=5\" target=\"_blank\">What defines modern core banking? Absolute stability and constant evolution</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FinTech Futures</font>",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPOU90RDlfdGtiZG43cC1YQnh4RmhPdmQwVXFkVGFXQjFMZ1FfSmJfTE1MR2hxWjJON0dGVUNBS3ZYeWFST1FCNXRDcXJENnN2WV9TcUlHMExpV3VJTmFiQ3lqNTJyZXpkTkpLUEFLYjhBQ3NndGVzQzAxaGhxX1BWZDY1U1dtY05xWlE?oc=5\" target=\"_blank\">The AI risk your telemetry won't catch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FinTech Futures</font>",
       "lang": "en"
     },
     {
-      "title": "US banks face pushback on efforts to shift liability for AI agents to consumers",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEVLVzFYdGJNb21SWG42RTVPTkk1M3I0ZzQ1ZE9TVlRBS19xNm1zQWlhdkhXUlZZeXBQOUlqd2tJbUpMLS1iRVpFcE5kUk1Fb1NRcXlaZ0xxSmY5Sk1RRWpCbEZETVdjbzl1MzFjNzlhd0lsLTlHYnJVT0JuWnhiOTBESklhR292WldSdWRsTWZJZUxDT3VHRDBMOUNhZTlpUGFHNzhwNmwyWmJ6VEZrWVZoa2E4endzS01PcmpUZw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEVLVzFYdGJNb21SWG42RTVPTkk1M3I0ZzQ1ZE9TVlRBS19xNm1zQWlhdkhXUlZZeXBQOUlqd2tJbUpMLS1iRVpFcE5kUk1Fb1NRcXlaZ0xxSmY5Sk1RRWpCbEZETVdjbzl1MzFjNzlhd0lsLTlHYnJVT0JuWnhiOTBESklhR292WldSdWRsTWZJZUxDT3VHRDBMOUNhZTlpUGFHNzhwNmwyWmJ6VEZrWVZoa2E4endzS01PcmpUZw?oc=5\" target=\"_blank\">US banks face pushback on efforts to shift liability for AI agents to consumers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "lang": "en"
-    },
-    {
-      "title": "The costly mistake of choosing all-in or no AI in compliance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHVYV0swRzdlNk8wZ1FDbXVQVUVpcU9pRTNCMGN3eUJqZlJOVFlPeExRM1pROXZTVmp5UkM5WjRNWDFOX0M1aVJ3NTNnRkpTNVgwTGpXanNYYjEycmhBZ1JGS19lUGNtUVctcVQtb3pBZWNKak1fanpxeGpFVWhLUlZzVkFDbW0wUDNKTEhiTldHWGJtd0RHTWtxYw?oc=5",
+      "title": "Gain lands $150m to take private markets AI into the US",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSkY0NzdqQldkMFhMSFVZVlZrZWEzMjVnb1JWbHJsR3hHcGVneDBxWEhaVHJtSzdNOWU4dWZUcVF2aUNuZzZIazVUVmRicGRPWk80RFZod3N5YTgzWTlXRjZjZmFHbHdsYi02QzlybXhfbmd3UTlicDdqUUh2TFpyZUFHdXNZRmd5MFgtYUFCMXdlMlk?oc=5",
       "source": "FinTech Global",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHVYV0swRzdlNk8wZ1FDbXVQVUVpcU9pRTNCMGN3eUJqZlJOVFlPeExRM1pROXZTVmp5UkM5WjRNWDFOX0M1aVJ3NTNnRkpTNVgwTGpXanNYYjEycmhBZ1JGS19lUGNtUVctcVQtb3pBZWNKak1fanpxeGpFVWhLUlZzVkFDbW0wUDNKTEhiTldHWGJtd0RHTWtxYw?oc=5\" target=\"_blank\">The costly mistake of choosing all-in or no AI in compliance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FinTech Global</font>",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOSkY0NzdqQldkMFhMSFVZVlZrZWEzMjVnb1JWbHJsR3hHcGVneDBxWEhaVHJtSzdNOWU4dWZUcVF2aUNuZzZIazVUVmRicGRPWk80RFZod3N5YTgzWTlXRjZjZmFHbHdsYi02QzlybXhfbmd3UTlicDdqUUh2TFpyZUFHdXNZRmd5MFgtYUFCMXdlMlk?oc=5\" target=\"_blank\">Gain lands $150m to take private markets AI into the US</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FinTech Global</font>",
       "lang": "en"
     },
     {
-      "title": "Quantum threat strikes fear into the heart of finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjZGdWV4c3ktQzFmTTFXU3B1YkVxM3FBMzVVdzJaaERoU2FTVzNadTZlQnQ0LVdkRkRGdGJ1c1JXWDZFakl2LVdRR2s0UHpaemdtcHF1V0tpV1piNDh3N0tTZFhwY21TUXdmUHZpNTJIWG9kWm1ueVp2U3dBNlpTNnNKSTQ3Z3g5Vlp3QW1wcklnUQ?oc=5",
-      "source": "POLITICO.eu",
-      "published": "2026-12-06",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjZGdWV4c3ktQzFmTTFXU3B1YkVxM3FBMzVVdzJaaERoU2FTVzNadTZlQnQ0LVdkRkRGdGJ1c1JXWDZFakl2LVdRR2s0UHpaemdtcHF1V0tpV1piNDh3N0tTZFhwY21TUXdmUHZpNTJIWG9kWm1ueVp2U3dBNlpTNnNKSTQ3Z3g5Vlp3QW1wcklnUQ?oc=5\" target=\"_blank\">Quantum threat strikes fear into the heart of finance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">POLITICO.eu</font>",
-      "lang": "en"
-    },
-    {
-      "title": "Everyday investors dump most stocks in a decade, save for 2 AI giants",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFQa3R5MUNLM0pySlRZdHZnQkhPajRkTFUxQU96eTBHNTZYaWMzc1FtSEJ6YjJfdm9lMzlUSTd1VUs2UFcxVzU0VjRGaDdscjItSlg0a1BMaWl4M29UOGo0eEhleDZiSFpPdU1tdlNrczI0UFFGOFI3ZERwMW53WkZqbTZvRnJUdlBzS3ZWQkpRUjNOUXloQkxTeTNIb2hIcHBUZWJBcXFaVlVfN2JmdDc0MFRtS2s?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-06",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFQa3R5MUNLM0pySlRZdHZnQkhPajRkTFUxQU96eTBHNTZYaWMzc1FtSEJ6YjJfdm9lMzlUSTd1VUs2UFcxVzU0VjRGaDdscjItSlg0a1BMaWl4M29UOGo0eEhleDZiSFpPdU1tdlNrczI0UFFGOFI3ZERwMW53WkZqbTZvRnJUdlBzS3ZWQkpRUjNOUXloQkxTeTNIb2hIcHBUZWJBcXFaVlVfN2JmdDc0MFRtS2s?oc=5\" target=\"_blank\">Everyday investors dump most stocks in a decade, save for 2 AI giants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
-      "lang": "en"
-    },
-    {
-      "title": "Senator Mark Warner Calls Nvidia “the Central Bank of AI Finance.” Here’s What It Has Guaranteed",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1ZPeVMzNl9saXVldHdQUVZ6b1Y2SlNZRDctR29MbWhfLW5xUDRjQXhfWVM3OHNLS2dFRGVkd0t1Q2tQR2s1a0R3NVFGZWU4cF9KMkllTnFMT09OWUZLQzk0NnFIc25MbXFfZGVEdFVwM09mZktjbFdwNEdhQmZfUmxpV1FCd1piLXZ5T2NYODRLOEItWEhIMnVDY1FvVGxlWlNSelhROFdmaFpWTHZBLTkzeThqU052RUE?oc=5",
-      "source": "TIKR.com",
-      "published": "2026-12-05",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1ZPeVMzNl9saXVldHdQUVZ6b1Y2SlNZRDctR29MbWhfLW5xUDRjQXhfWVM3OHNLS2dFRGVkd0t1Q2tQR2s1a0R3NVFGZWU4cF9KMkllTnFMT09OWUZLQzk0NnFIc25MbXFfZGVEdFVwM09mZktjbFdwNEdhQmZfUmxpV1FCd1piLXZ5T2NYODRLOEItWEhIMnVDY1FvVGxlWlNSelhROFdmaFpWTHZBLTkzeThqU052RUE?oc=5\" target=\"_blank\">Senator Mark Warner Calls Nvidia “the Central Bank of AI Finance.” Here’s What It Has Guaranteed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TIKR.com</font>",
-      "lang": "en"
-    },
-    {
-      "title": "Fintech and Fraud",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lSUhsRXFDMXVxU3BuSjV1TmstSFF1UU1MbU1jLUtxZWJWVlktWFJJYlNBSGkwVG9qVjRVX2VHaXhHQ1BKcHp5aGNYTzBMSzk4RzlFMmFxVU5QSjEyQ3Vaa3hPa0FFa25qY3drYnZtcnIwRGYzaTg3ZnJB?oc=5",
-      "source": "Banking Exchange",
-      "published": "2026-12-04",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9lSUhsRXFDMXVxU3BuSjV1TmstSFF1UU1MbU1jLUtxZWJWVlktWFJJYlNBSGkwVG9qVjRVX2VHaXhHQ1BKcHp5aGNYTzBMSzk4RzlFMmFxVU5QSjEyQ3Vaa3hPa0FFa25qY3drYnZtcnIwRGYzaTg3ZnJB?oc=5\" target=\"_blank\">Fintech and Fraud</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Banking Exchange</font>",
-      "lang": "en"
-    },
-    {
-      "title": "Top Fintech Stocks Poised to Ride the AI and Digital Innovation Wave",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUFl4azBmNkZOemlJV2l0Q2R1VWZBNHVvZEdkQWxsZmtYLXpXRGFfdm1mVFdiZ19DbnVqY1MzNktfdG1IM1RxMVMyLVRtOVFDNEtvaGctZFpPa3NjNVpwMVpyUmJxSWwwVDU1MWJKMVctQ2E5bFZSb3E5dVpKUXlrRGVpS1BleDZFZkZWendEbV9aMU5uNVZ0S2xDSQ?oc=5",
+      "title": "3 Canadian AI Stocks With Revenue Growth Up To 105%",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFRpaVBEaTFRUGV6Ri1SZEJ6OTBfTW11NHlQaHFlUkxkWURYYk1BQ1BRUDVpcXRHTlowbFdHZGhWODVqb2NkekpleERSeVRPcmNlYWFQMVc3N0tSZUJ5LXl6dFVMOExmcHd0MFhlS3JMeHczQUV1MzBESEp4UGpIcDRHYld3dkhFX3FyVHZvY0ZHcmFfOUxB?oc=5",
       "source": "Yahoo Finance",
-      "published": "2026-12-03",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOUFl4azBmNkZOemlJV2l0Q2R1VWZBNHVvZEdkQWxsZmtYLXpXRGFfdm1mVFdiZ19DbnVqY1MzNktfdG1IM1RxMVMyLVRtOVFDNEtvaGctZFpPa3NjNVpwMVpyUmJxSWwwVDU1MWJKMVctQ2E5bFZSb3E5dVpKUXlrRGVpS1BleDZFZkZWendEbV9aMU5uNVZ0S2xDSQ?oc=5\" target=\"_blank\">Top Fintech Stocks Poised to Ride the AI and Digital Innovation Wave</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFRpaVBEaTFRUGV6Ri1SZEJ6OTBfTW11NHlQaHFlUkxkWURYYk1BQ1BRUDVpcXRHTlowbFdHZGhWODVqb2NkekpleERSeVRPcmNlYWFQMVc3N0tSZUJ5LXl6dFVMOExmcHd0MFhlS3JMeHczQUV1MzBESEp4UGpIcDRHYld3dkhFX3FyVHZvY0ZHcmFfOUxB?oc=5\" target=\"_blank\">3 Canadian AI Stocks With Revenue Growth Up To 105%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "lang": "en"
+    },
+    {
+      "title": "Claude Personal Finance Is Easy to Use. Is It Worth It?",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2FNOE5hdjVGMm9IWWtEY1JSWU5DX1BDNzA3TzhhUlZ1UEIxUm5XeE5scW5mUjctb00wNG9zMkt0a2Y2Q09MUHBtUXl0Nmdsb0JLQlpyekUwOUF2d1l1Y2E3aWlBNVp6ZHhWNmVzWC1kNkFvVGlwc3RzUEE0R3lrdndVN1dramY1SFZfaDlTRlVZanA1NjEtUDNYSVNxVmRjbHlkZzZXUkphSlE?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-12-12",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2FNOE5hdjVGMm9IWWtEY1JSWU5DX1BDNzA3TzhhUlZ1UEIxUm5XeE5scW5mUjctb00wNG9zMkt0a2Y2Q09MUHBtUXl0Nmdsb0JLQlpyekUwOUF2d1l1Y2E3aWlBNVp6ZHhWNmVzWC1kNkFvVGlwc3RzUEE0R3lrdndVN1dramY1SFZfaDlTRlVZanA1NjEtUDNYSVNxVmRjbHlkZzZXUkphSlE?oc=5\" target=\"_blank\">Claude Personal Finance Is Easy to Use. Is It Worth It?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+      "lang": "en"
+    },
+    {
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm83VDEyZ1Axc2d2Z3hhNm1NMzlGN3FqeVQtVExmaVNaQ3FLTVdFWERGZGpKeW9mV0VPWmwybVc4Um5vdmkyTzVTQjVwTXZNU2JabVBzOWlpbk1MNEdsRWVIeUN5X0dzbkFTdnZKZno4cklhandRX1pmT0F6WDJFalI3QjBVZlRjSWt1Y0NPSUFJOHVFTUpUaVRadnFUU1llRFJJNlZ0U2lYZw?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-10",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm83VDEyZ1Axc2d2Z3hhNm1NMzlGN3FqeVQtVExmaVNaQ3FLTVdFWERGZGpKeW9mV0VPWmwybVc4Um5vdmkyTzVTQjVwTXZNU2JabVBzOWlpbk1MNEdsRWVIeUN5X0dzbkFTdnZKZno4cklhandRX1pmT0F6WDJFalI3QjBVZlRjSWt1Y0NPSUFJOHVFTUpUaVRadnFUU1llRFJJNlZ0U2lYZw?oc=5\" target=\"_blank\">AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
       "lang": "en"
     }
   ],
   "zh_news": [
     {
-      "title": "以融资结构之“优” 促人工智能之“进”",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMC1YTkZ1aWFENWEwa04xSG1TSjgyZTVXZzFTM2hYVzFmUVZXc1BOMkMxQllMbEVkQnU5YUhtWnpfV0hoY1I2WExUSFlMVUpXWm1RV3pEQkxkajJUTnBiMms1dzFzMnN0Sk9lRmJSQjRsQkE4U256c2w3V2FqUTk1RGVB?oc=5",
-      "source": "新浪网",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQMC1YTkZ1aWFENWEwa04xSG1TSjgyZTVXZzFTM2hYVzFmUVZXc1BOMkMxQllMbEVkQnU5YUhtWnpfV0hoY1I2WExUSFlMVUpXWm1RV3pEQkxkajJUTnBiMms1dzFzMnN0Sk9lRmJSQjRsQkE4U256c2w3V2FqUTk1RGVB?oc=5\" target=\"_blank\">以融资结构之“优” 促人工智能之“进”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+      "title": "AI驱动的金融科技平台怎样实践ESG？这有一个“科技向善”样本_公司新闻",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKNENSUEV3anVwZjgzNWhmaW1mUHpSTEZsc21wX0pqV2luZHJJMF9NN0ZZdjMzc0VKMjZwY3AtUW5ZcUZVUzZlT3d4VnROWHVobTEySHFWVElNaldOb3BHX2VR?oc=5",
+      "source": "证券之星",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKNENSUEV3anVwZjgzNWhmaW1mUHpSTEZsc21wX0pqV2luZHJJMF9NN0ZZdjMzc0VKMjZwY3AtUW5ZcUZVUzZlT3d4VnROWHVobTEySHFWVElNaldOb3BHX2VR?oc=5\" target=\"_blank\">AI驱动的金融科技平台怎样实践ESG？这有一个“科技向善”样本_公司新闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券之星</font>",
       "lang": "zh"
     },
     {
-      "title": "从银行到律所，AI威胁加密安全的消息让咨询电话响到午夜",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aQlFyOWpHM0doTnEyNzhOVmJBZzEtSEtuT0VnZ05qXzNZT3pRWFpDbE9SbVplTl92SGlsZmdTeFNSQ1kwbEgyXw?oc=5",
+      "title": "“智能催收多Agent系统”荣获长三角金融科技大赛AI应用优秀奖",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zWVhuakg0b3llZ0J1NXNBVzVJTmZBUmFUcW9UbEdiN3BSVi1TVlQycnNDZ0JGWWRyR0VCQlVRSDJHaDQ1ZUY1M1RSbWZXQzdVNUtxTUZKaGR4OVJDYnJoNlVGbTRUeU41OUdVaElqUmRoZFhSOWUtTExqVWc?oc=5",
+      "source": "中国日报网",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE0zWVhuakg0b3llZ0J1NXNBVzVJTmZBUmFUcW9UbEdiN3BSVi1TVlQycnNDZ0JGWWRyR0VCQlVRSDJHaDQ1ZUY1M1RSbWZXQzdVNUtxTUZKaGR4OVJDYnJoNlVGbTRUeU41OUdVaElqUmRoZFhSOWUtTExqVWc?oc=5\" target=\"_blank\">“智能催收多Agent系统”荣获长三角金融科技大赛AI应用优秀奖</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国日报网</font>",
+      "lang": "zh"
+    },
+    {
+      "title": "每日互动携个知·智能工作站走进温州 探索银行业AI落地路径",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBadmREcDNadFhremFfMzBYMDlDTnVXelBBc1NkemtoS1hlczNCb3NQb3lKaFh5ZDhnaVJLY2xNaTZSWnFkSThySjA3RE9ONFNqNUZac051dkRHRDlCbTZRcTJB?oc=5",
+      "source": "中宏网",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBadmREcDNadFhremFfMzBYMDlDTnVXelBBc1NkemtoS1hlczNCb3NQb3lKaFh5ZDhnaVJLY2xNaTZSWnFkSThySjA3RE9ONFNqNUZac051dkRHRDlCbTZRcTJB?oc=5\" target=\"_blank\">每日互动携个知·智能工作站走进温州 探索银行业AI落地路径</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中宏网</font>",
+      "lang": "zh"
+    },
+    {
+      "title": "东亚银行内地首设人工智能中心，将成立AI风险委员会",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YNnhEdWlzdVMwemljbEh4VjJtNEFfTEZhUXRtMmpEYWJCT0VEUUxKWGF0T200bHNwVFBwYkRQUkxXR3QwNlFsclhfZTFuT3RrLWRmeV8tdTRtQ3BLeXEtbld1aw?oc=5",
+      "source": "移动支付网",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YNnhEdWlzdVMwemljbEh4VjJtNEFfTEZhUXRtMmpEYWJCT0VEUUxKWGF0T200bHNwVFBwYkRQUkxXR3QwNlFsclhfZTFuT3RrLWRmeV8tdTRtQ3BLeXEtbld1aw?oc=5\" target=\"_blank\">东亚银行内地首设人工智能中心，将成立AI风险委员会</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">移动支付网</font>",
+      "lang": "zh"
+    },
+    {
+      "title": "AI时代攻防赛跑加速：网络威胁被放大，美国多家金融机构又中招了！",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nSlhBX3QyNXpRV1RWcDFmT1N6RWpoRE1hMFZIVE9hX1ItcGFMdUhxNERzSmhlZUNtOXc2WW9Qa3U4NVpqM0hCbw?oc=5",
       "source": "财联社",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aQlFyOWpHM0doTnEyNzhOVmJBZzEtSEtuT0VnZ05qXzNZT3pRWFpDbE9SbVplTl92SGlsZmdTeFNSQ1kwbEgyXw?oc=5\" target=\"_blank\">从银行到律所，AI威胁加密安全的消息让咨询电话响到午夜</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nSlhBX3QyNXpRV1RWcDFmT1N6RWpoRE1hMFZIVE9hX1ItcGFMdUhxNERzSmhlZUNtOXc2WW9Qa3U4NVpqM0hCbw?oc=5\" target=\"_blank\">AI时代攻防赛跑加速：网络威胁被放大，美国多家金融机构又中招了！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
       "lang": "zh"
     },
     {
-      "title": "纽约要求银行、金融科技等企业披露面向客户的智能体AI部署情况",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NMElXOXBKbWZXWWZRLU9vTDNMSjJKM1RwMy1LVURwTHZjQjBaRnNsV2tsQlBlckdWS2Q3Qjh6Uy1nRk1YR18wcUc3Vi1sRDhCVFJFby1EMG92YVN3ZUdleUY2OA?oc=5",
+      "title": "金融科技创新应用声明书：基于大模型与Agent智能体的智能信贷风控服务",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GYmt1MGVtclNJTC1Oc0VQTjVrVmVLS0NRYmx5blFBMVhVdV9ZNnpzNUV6MkRpQWJKbTNzRk81eWhJaXBXMFZmRFFSU3dES3F0VlZ5ZnAySlI5d25ZTXRLa0JKWTBwZw?oc=5",
       "source": "移动支付网",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NMElXOXBKbWZXWWZRLU9vTDNMSjJKM1RwMy1LVURwTHZjQjBaRnNsV2tsQlBlckdWS2Q3Qjh6Uy1nRk1YR18wcUc3Vi1sRDhCVFJFby1EMG92YVN3ZUdleUY2OA?oc=5\" target=\"_blank\">纽约要求银行、金融科技等企业披露面向客户的智能体AI部署情况</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">移动支付网</font>",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GYmt1MGVtclNJTC1Oc0VQTjVrVmVLS0NRYmx5blFBMVhVdV9ZNnpzNUV6MkRpQWJKbTNzRk81eWhJaXBXMFZmRFFSU3dES3F0VlZ5ZnAySlI5d25ZTXRLa0JKWTBwZw?oc=5\" target=\"_blank\">金融科技创新应用声明书：基于大模型与Agent智能体的智能信贷风控服务</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">移动支付网</font>",
       "lang": "zh"
     },
     {
-      "title": "金融科技创新应用声明书：基于AI大模型的移动端贷前展业服务",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tbzhQdm12Ymg4UU5fQ05MejZzcXhCUndtZl9CNGV0cFFqa3NKdFFPUVJwYUxMNHU0VjlhSVZhMERoQ1M1cHRQVUEtUFpDQWlDR1ZERS1vSy1ycU1DbEJtRDI1OWQ2bkFU?oc=5",
-      "source": "移动支付网",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tbzhQdm12Ymg4UU5fQ05MejZzcXhCUndtZl9CNGV0cFFqa3NKdFFPUVJwYUxMNHU0VjlhSVZhMERoQ1M1cHRQVUEtUFpDQWlDR1ZERS1vSy1ycU1DbEJtRDI1OWQ2bkFU?oc=5\" target=\"_blank\">金融科技创新应用声明书：基于AI大模型的移动端贷前展业服务</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">移动支付网</font>",
+      "title": "从遗留系统的复杂性到可组合银行业务：云平台工程与 BIAN 如何实现 AI 就绪的银行架构",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUdzRXg0RTVDNnF5WVpkcGVmMjRUTjZsdWtLYTZlcEVBTHdyeFpiSmplSE1vbnJmY3pTZ2lKQW14WjdraVFjekZ3ZTlhUlg4QXdPNGM1c2tQZzBaOE1JNUEyTWlRWmlVc1FFWWdMeVNGSHFvcUtDdkF1empVU0tkcG56MA?oc=5",
+      "source": "IBM",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUdzRXg0RTVDNnF5WVpkcGVmMjRUTjZsdWtLYTZlcEVBTHdyeFpiSmplSE1vbnJmY3pTZ2lKQW14WjdraVFjekZ3ZTlhUlg4QXdPNGM1c2tQZzBaOE1JNUEyTWlRWmlVc1FFWWdMeVNGSHFvcUtDdkF1empVU0tkcG56MA?oc=5\" target=\"_blank\">从遗留系统的复杂性到可组合银行业务：云平台工程与 BIAN 如何实现 AI 就绪的银行架构</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
       "lang": "zh"
     },
     {
-      "title": "AI领航建功新程：2026年上海金融系统“人工智能”大赛决赛在沪举办",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lTW5rS3FvNVVpWHAtUWV3ejdkcDlrU3BxTlZMSkt6OG9vbGpkX2M2NlpaSHptc1AxMzJ4S0JUTzFnWi1XQkNBWGFVaERuYXc2XzFULTlDdkkxRERQV3pOVzBsR0V6YzRxSWw5cXA4dEs?oc=5",
-      "source": "新浪网",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5lTW5rS3FvNVVpWHAtUWV3ejdkcDlrU3BxTlZMSkt6OG9vbGpkX2M2NlpaSHptc1AxMzJ4S0JUTzFnWi1XQkNBWGFVaERuYXc2XzFULTlDdkkxRERQV3pOVzBsR0V6YzRxSWw5cXA4dEs?oc=5\" target=\"_blank\">AI领航建功新程：2026年上海金融系统“人工智能”大赛决赛在沪举办</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+      "title": "汇正财经荣获长三角金融科技大赛双奖，“小鲸·知几”AI投顾服务平台隆重亮相",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45NzZIbjVVdnc5dXEwenZSZjhQdzhFX0xwMVIwSk53V0Y0Rm84b0R3eVBGdVpSbGhFNW92eDB5UzBDbC1ja0hqVmhyTEhVX1NSY01pVVk1ZktDNE9wQVZjSUpBdW9vVUtlRmpyN2ZOUQ?oc=5",
+      "source": "央广财经",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE45NzZIbjVVdnc5dXEwenZSZjhQdzhFX0xwMVIwSk53V0Y0Rm84b0R3eVBGdVpSbGhFNW92eDB5UzBDbC1ja0hqVmhyTEhVX1NSY01pVVk1ZktDNE9wQVZjSUpBdW9vVUtlRmpyN2ZOUQ?oc=5\" target=\"_blank\">汇正财经荣获长三角金融科技大赛双奖，“小鲸·知几”AI投顾服务平台隆重亮相</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">央广财经</font>",
       "lang": "zh"
     },
     {
-      "title": "鲁班AI Agent首次亮相新加坡金融科技节",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpaUZQdzh2NUEzWjdlc1VZRlh2YXFwSV9HSWZBZlg2cTBDWlFfRklOZ2FmQXlneGQ2TjdHSjFXUi1wSmJXUEt3UVJzTmp6VlBndWVkcXk2cDhaak4xYWRfN3JtMUZ6bmdHZXRJUkQwV2E?oc=5",
-      "source": "中国科技网",
-      "published": "2026-12-05",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBpaUZQdzh2NUEzWjdlc1VZRlh2YXFwSV9HSWZBZlg2cTBDWlFfRklOZ2FmQXlneGQ2TjdHSjFXUi1wSmJXUEt3UVJzTmp6VlBndWVkcXk2cDhaak4xYWRfN3JtMUZ6bmdHZXRJUkQwV2E?oc=5\" target=\"_blank\">鲁班AI Agent首次亮相新加坡金融科技节</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国科技网</font>",
+      "title": "AI重塑人力资源，科技焕新金融",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QZV9tdTY2TkRscDBrNm00ZjQ0MzlueUJZM0Z4bkg3NjhzOXk4NFRsTE9WZ1BpTFlvQ0p3MDZNLVYwZk80Nzc3QTkyRE55NEdQRUxUSEVNS3F1dw?oc=5",
+      "source": "上观新闻",
+      "published": "2026-12-11",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QZV9tdTY2TkRscDBrNm00ZjQ0MzlueUJZM0Z4bkg3NjhzOXk4NFRsTE9WZ1BpTFlvQ0p3MDZNLVYwZk80Nzc3QTkyRE55NEdQRUxUSEVNS3F1dw?oc=5\" target=\"_blank\">AI重塑人力资源，科技焕新金融</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观新闻</font>",
       "lang": "zh"
     },
     {
-      "title": "2026金融科技大会在雄安新区举办",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOenZycGdQQTIzZDBRZ0gwTzZCMVZKTC1SSVlHM3dWYW8zS2dENWl1cFNfbVg3bGRxQ1puVzZ0R0gwRnExU2ZtNzFzcVAyOUQtZk0xUXR4M1doY1NFVm12VUotdVk3UFNDdUwzS2dmdVZYcmlyeGYxYWpqUFlvRVhTdg?oc=5",
-      "source": "中国雄安官网",
-      "published": "2026-12-04",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOenZycGdQQTIzZDBRZ0gwTzZCMVZKTC1SSVlHM3dWYW8zS2dENWl1cFNfbVg3bGRxQ1puVzZ0R0gwRnExU2ZtNzFzcVAyOUQtZk0xUXR4M1doY1NFVm12VUotdVk3UFNDdUwzS2dmdVZYcmlyeGYxYWpqUFlvRVhTdg?oc=5\" target=\"_blank\">2026金融科技大会在雄安新区举办</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国雄安官网</font>",
-      "lang": "zh"
-    },
-    {
-      "title": "央行将稳妥推进人工智能在金融领域应用_公告提示_首都之窗",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHQkcwX3B4d0JIX0Jmd0ZLNnhQTjdUdTFyNkRxWmQ0UTVOYVhLZmVEOFZFdkNYbUtyU01rM3lmREFiRUFaUzJUaDlPQk1yVHJxRzB4c05NQjdZNWNsMW1QWTBaMFphNGs4TXpWX2QzblV2MWhNRG5nelgtdw?oc=5",
-      "source": "北京市人民政府门户网站",
-      "published": "2026-12-04",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBHQkcwX3B4d0JIX0Jmd0ZLNnhQTjdUdTFyNkRxWmQ0UTVOYVhLZmVEOFZFdkNYbUtyU01rM3lmREFiRUFaUzJUaDlPQk1yVHJxRzB4c05NQjdZNWNsMW1QWTBaMFphNGs4TXpWX2QzblV2MWhNRG5nelgtdw?oc=5\" target=\"_blank\">央行将稳妥推进人工智能在金融领域应用_公告提示_首都之窗</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北京市人民政府门户网站</font>",
-      "lang": "zh"
-    },
-    {
-      "title": "央行发声推进AI金融！金融科技ETF“霸榜”，相关ETF怎么选？",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qbGd6aDJ6SzJrWUNQVFp3WGpkcTJXc2QxY3h4SUxfWTZiN2ZyRV9qZ3huUExDSW9KUjNkSHNLZVVkTXo3VkxDTFNMSTg4R2dj?oc=5",
-      "source": "Sohu",
-      "published": "2026-12-03",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qbGd6aDJ6SzJrWUNQVFp3WGpkcTJXc2QxY3h4SUxfWTZiN2ZyRV9qZ3huUExDSW9KUjNkSHNLZVVkTXo3VkxDTFNMSTg4R2dj?oc=5\" target=\"_blank\">央行发声推进AI金融！金融科技ETF“霸榜”，相关ETF怎么选？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sohu</font>",
-      "lang": "zh"
-    },
-    {
-      "title": "中国人民银行行长潘功胜：将进一步完善人工智能企业融资支持体系",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcV9aaEJ6eVVqNFRJbWw5UnlyMkt6UzVtamYzRzhHZ1VSZjdfT1ZEcWdBQmZDUWUxQ0N0VGlibGlFcC1rY1BSVjRreHZYMy0wUUtmWndfckFSTlVFaDFsSG5XcnczdUwzc0QzTHJzZVNrTEowS092RU8xSnI3cUVLQ1JxXzNqMm5SQ3lwWTVCdw?oc=5",
-      "source": "21财经",
-      "published": "2026-12-03",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQcV9aaEJ6eVVqNFRJbWw5UnlyMkt6UzVtamYzRzhHZ1VSZjdfT1ZEcWdBQmZDUWUxQ0N0VGlibGlFcC1rY1BSVjRreHZYMy0wUUtmWndfckFSTlVFaDFsSG5XcnczdUwzc0QzTHJzZVNrTEowS092RU8xSnI3cUVLQ1JxXzNqMm5SQ3lwWTVCdw?oc=5\" target=\"_blank\">中国人民银行行长潘功胜：将进一步完善人工智能企业融资支持体系</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
+      "title": "AI金融科技企业Rogo完成4亿美元E轮融资 估值达37.5亿美元",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fSUZ6Z0hPX1k5X3dYNzZmZE11UFc2Zjd2c0twek9ONC1pcjFsRE81dmJLaFFjMks5cldwc0FPZy1zeHduVHVXSg?oc=5",
+      "source": "品玩",
+      "published": "2026-12-11",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fSUZ6Z0hPX1k5X3dYNzZmZE11UFc2Zjd2c0twek9ONC1pcjFsRE81dmJLaFFjMks5cldwc0FPZy1zeHduVHVXSg?oc=5\" target=\"_blank\">AI金融科技企业Rogo完成4亿美元E轮融资 估值达37.5亿美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">品玩</font>",
       "lang": "zh"
     }
   ],
   "all_news": [
     {
-      "title": "以融资结构之“优” 促人工智能之“进”",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMC1YTkZ1aWFENWEwa04xSG1TSjgyZTVXZzFTM2hYVzFmUVZXc1BOMkMxQllMbEVkQnU5YUhtWnpfV0hoY1I2WExUSFlMVUpXWm1RV3pEQkxkajJUTnBiMms1dzFzMnN0Sk9lRmJSQjRsQkE4U256c2w3V2FqUTk1RGVB?oc=5",
-      "source": "新浪网",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQMC1YTkZ1aWFENWEwa04xSG1TSjgyZTVXZzFTM2hYVzFmUVZXc1BOMkMxQllMbEVkQnU5YUhtWnpfV0hoY1I2WExUSFlMVUpXWm1RV3pEQkxkajJUTnBiMms1dzFzMnN0Sk9lRmJSQjRsQkE4U256c2w3V2FqUTk1RGVB?oc=5\" target=\"_blank\">以融资结构之“优” 促人工智能之“进”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
+      "title": "AI驱动的金融科技平台怎样实践ESG？这有一个“科技向善”样本_公司新闻",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKNENSUEV3anVwZjgzNWhmaW1mUHpSTEZsc21wX0pqV2luZHJJMF9NN0ZZdjMzc0VKMjZwY3AtUW5ZcUZVUzZlT3d4VnROWHVobTEySHFWVElNaldOb3BHX2VR?oc=5",
+      "source": "证券之星",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKNENSUEV3anVwZjgzNWhmaW1mUHpSTEZsc21wX0pqV2luZHJJMF9NN0ZZdjMzc0VKMjZwY3AtUW5ZcUZVUzZlT3d4VnROWHVobTEySHFWVElNaldOb3BHX2VR?oc=5\" target=\"_blank\">AI驱动的金融科技平台怎样实践ESG？这有一个“科技向善”样本_公司新闻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">证券之星</font>",
       "lang": "zh",
-      "title_zh": "以融资结构之“优” 促人工智能之“进”",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQMC1YTkZ1aWFENWEwa04xSG1TSjgyZTVXZzFTM2"
+      "title_zh": "AI驱动的金融科技平台怎样实践ESG？这有一个“科技向善”样本_公司新闻",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKNENSUEV3anVwZjgzNWhmaW1mUHpSTEZsc21wX0"
     },
     {
-      "title": "Redberry launches liability cover for businesses using AI agents",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDgzQ2tqWllfNUFzVkxVYlVsWXpiSmpCdFBINjFodGdHeFIyOEw5ckJwVlJXSGRySHJWekZQTFdlZzFmTkxJVGY0SkJNNjVrMmJOVzZ6X1JRdEdzQ1oyN1ZKRmJZQ2dzRHBIU3Q5U1JHTnMtRlAxRjZsSDR6WF9lcjN4Z3J6VDJFVm40ZjczeXJtNW1EQ295Z01zY25EQ1NJLXlnS2kzRQ?oc=5",
-      "source": "The Paypers",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDgzQ2tqWllfNUFzVkxVYlVsWXpiSmpCdFBINjFodGdHeFIyOEw5ckJwVlJXSGRySHJWekZQTFdlZzFmTkxJVGY0SkJNNjVrMmJOVzZ6X1JRdEdzQ1oyN1ZKRmJZQ2dzRHBIU3Q5U1JHTnMtRlAxRjZsSDR6WF9lcjN4Z3J6VDJFVm40ZjczeXJtNW1EQ295Z01zY25EQ1NJLXlnS2kzRQ?oc=5\" target=\"_blank\">Redberry launches liability cover for businesses using AI agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Paypers</font>",
+      "title": "“智能催收多Agent系统”荣获长三角金融科技大赛AI应用优秀奖",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zWVhuakg0b3llZ0J1NXNBVzVJTmZBUmFUcW9UbEdiN3BSVi1TVlQycnNDZ0JGWWRyR0VCQlVRSDJHaDQ1ZUY1M1RSbWZXQzdVNUtxTUZKaGR4OVJDYnJoNlVGbTRUeU41OUdVaElqUmRoZFhSOWUtTExqVWc?oc=5",
+      "source": "中国日报网",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE0zWVhuakg0b3llZ0J1NXNBVzVJTmZBUmFUcW9UbEdiN3BSVi1TVlQycnNDZ0JGWWRyR0VCQlVRSDJHaDQ1ZUY1M1RSbWZXQzdVNUtxTUZKaGR4OVJDYnJoNlVGbTRUeU41OUdVaElqUmRoZFhSOWUtTExqVWc?oc=5\" target=\"_blank\">“智能催收多Agent系统”荣获长三角金融科技大赛AI应用优秀奖</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国日报网</font>",
+      "lang": "zh",
+      "title_zh": "“智能催收多Agent系统”荣获长三角金融科技大赛AI应用优秀奖",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE0zWVhuakg0b3llZ0J1NXNBVzVJTmZBUmFUcW9UbE"
+    },
+    {
+      "title": "每日互动携个知·智能工作站走进温州 探索银行业AI落地路径",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBadmREcDNadFhremFfMzBYMDlDTnVXelBBc1NkemtoS1hlczNCb3NQb3lKaFh5ZDhnaVJLY2xNaTZSWnFkSThySjA3RE9ONFNqNUZac051dkRHRDlCbTZRcTJB?oc=5",
+      "source": "中宏网",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBadmREcDNadFhremFfMzBYMDlDTnVXelBBc1NkemtoS1hlczNCb3NQb3lKaFh5ZDhnaVJLY2xNaTZSWnFkSThySjA3RE9ONFNqNUZac051dkRHRDlCbTZRcTJB?oc=5\" target=\"_blank\">每日互动携个知·智能工作站走进温州 探索银行业AI落地路径</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中宏网</font>",
+      "lang": "zh",
+      "title_zh": "每日互动携个知·智能工作站走进温州 探索银行业AI落地路径",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBadmREcDNadFhremFfMzBYMDlDTnVXelBBc1Nkem"
+    },
+    {
+      "title": "东亚银行内地首设人工智能中心，将成立AI风险委员会",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YNnhEdWlzdVMwemljbEh4VjJtNEFfTEZhUXRtMmpEYWJCT0VEUUxKWGF0T200bHNwVFBwYkRQUkxXR3QwNlFsclhfZTFuT3RrLWRmeV8tdTRtQ3BLeXEtbld1aw?oc=5",
+      "source": "移动支付网",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YNnhEdWlzdVMwemljbEh4VjJtNEFfTEZhUXRtMmpEYWJCT0VEUUxKWGF0T200bHNwVFBwYkRQUkxXR3QwNlFsclhfZTFuT3RrLWRmeV8tdTRtQ3BLeXEtbld1aw?oc=5\" target=\"_blank\">东亚银行内地首设人工智能中心，将成立AI风险委员会</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">移动支付网</font>",
+      "lang": "zh",
+      "title_zh": "东亚银行内地首设人工智能中心，将成立AI风险委员会",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YNnhEdWlzdVMwemljbEh4VjJtNEFfTEZhUXRtMm"
+    },
+    {
+      "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWxVa3U2TUt4S2dqRW9VV2ZRSU53RFhHWGtDTjhXZkxUV3JpbVRKZk1aVGN3QmJrWXl1QnYyZ1hrQ1lsaUNsTEdFaEFXUnQwSlA5V2JYdGRqbEhSMHhzdmJfd3RUQXg5TXltdmdCN0pvWkRNWmUxaWVqSURpWVdLTEQyRXdzWVREQ2FkTTZQek5OcHNCRy1oMTJlUTZlSlJyQVNPeHN3?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWxVa3U2TUt4S2dqRW9VV2ZRSU53RFhHWGtDTjhXZkxUV3JpbVRKZk1aVGN3QmJrWXl1QnYyZ1hrQ1lsaUNsTEdFaEFXUnQwSlA5V2JYdGRqbEhSMHhzdmJfd3RUQXg5TXltdmdCN0pvWkRNWmUxaWVqSURpWVdLTEQyRXdzWVREQ2FkTTZQek5OcHNCRy1oMTJlUTZlSlJyQVNPeHN3?oc=5\" target=\"_blank\">AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
       "lang": "en",
-      "title_zh": "Redberry launches liability cover for businesses using AI agents",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDgzQ2tqWllfNUFzVkxVYlVsWXpiSmpCdFBINj"
+      "title_zh": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWxVa3U2TUt4S2dqRW9VV2ZRSU53RFhHWGtDTj"
     },
     {
-      "title": "从银行到律所，AI威胁加密安全的消息让咨询电话响到午夜",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aQlFyOWpHM0doTnEyNzhOVmJBZzEtSEtuT0VnZ05qXzNZT3pRWFpDbE9SbVplTl92SGlsZmdTeFNSQ1kwbEgyXw?oc=5",
+      "title": "AI时代攻防赛跑加速：网络威胁被放大，美国多家金融机构又中招了！",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nSlhBX3QyNXpRV1RWcDFmT1N6RWpoRE1hMFZIVE9hX1ItcGFMdUhxNERzSmhlZUNtOXc2WW9Qa3U4NVpqM0hCbw?oc=5",
       "source": "财联社",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aQlFyOWpHM0doTnEyNzhOVmJBZzEtSEtuT0VnZ05qXzNZT3pRWFpDbE9SbVplTl92SGlsZmdTeFNSQ1kwbEgyXw?oc=5\" target=\"_blank\">从银行到律所，AI威胁加密安全的消息让咨询电话响到午夜</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
+      "published": "2026-12-15",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nSlhBX3QyNXpRV1RWcDFmT1N6RWpoRE1hMFZIVE9hX1ItcGFMdUhxNERzSmhlZUNtOXc2WW9Qa3U4NVpqM0hCbw?oc=5\" target=\"_blank\">AI时代攻防赛跑加速：网络威胁被放大，美国多家金融机构又中招了！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">财联社</font>",
       "lang": "zh",
-      "title_zh": "从银行到律所，AI威胁加密安全的消息让咨询电话响到午夜",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aQlFyOWpHM0doTnEyNzhOVmJBZzEtSEtuT0VnZ0"
+      "title_zh": "AI时代攻防赛跑加速：网络威胁被放大，美国多家金融机构又中招了！",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nSlhBX3QyNXpRV1RWcDFmT1N6RWpoRE1hMFZIVE"
     },
     {
-      "title": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0ZZSWxyd3dGY0NFQmhBSk5RdVFKczQwbDJOYUxOYV9QSmRPdy1tLVVzcG56RVFHMXdzZVBGRHJNOEJFQ0VGUkEtSDVOTTZJeWRURUFhQWV1R21VLW1uNENwWDFmYjlpcEo3QUdra1kyd0lGVjZob1R4dDFoTHFKZWtQcHBKbkdTaGp3SlhfaFhBNTE5UjgxWGZxWHRYM1FCTFBuV2JPMU92c3IwZ3VfQ0VOX05sNlVpY2taZC1wYnpiOU9ZTEhOcVZUTU5fZWVGbGsyUQ?oc=5",
+      "title": "金融科技创新应用声明书：基于大模型与Agent智能体的智能信贷风控服务",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GYmt1MGVtclNJTC1Oc0VQTjVrVmVLS0NRYmx5blFBMVhVdV9ZNnpzNUV6MkRpQWJKbTNzRk81eWhJaXBXMFZmRFFSU3dES3F0VlZ5ZnAySlI5d25ZTXRLa0JKWTBwZw?oc=5",
+      "source": "移动支付网",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GYmt1MGVtclNJTC1Oc0VQTjVrVmVLS0NRYmx5blFBMVhVdV9ZNnpzNUV6MkRpQWJKbTNzRk81eWhJaXBXMFZmRFFSU3dES3F0VlZ5ZnAySlI5d25ZTXRLa0JKWTBwZw?oc=5\" target=\"_blank\">金融科技创新应用声明书：基于大模型与Agent智能体的智能信贷风控服务</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">移动支付网</font>",
+      "lang": "zh",
+      "title_zh": "金融科技创新应用声明书：基于大模型与Agent智能体的智能信贷风控服务",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GYmt1MGVtclNJTC1Oc0VQTjVrVmVLS0NRYmx5bl"
+    },
+    {
+      "title": "Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3h0RS1ic1JKbzRieVNvWjhjV09DUXJpb1UtODUwdUNaMzc0UlNWbDEtVEczVy14WVpmZ1NkTWtQWDE5VV9INWxwOVpJWU9LRnZXRFBzbnpDMFVGNDg2bHZxeERqa0RPMVhEclB0Rk96NWx2eXQxdXVpa0dzZU1MOWk2cVNYR0x1UTRlaVBVNG0zTS1B?oc=5",
       "source": "Yahoo Finance",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0ZZSWxyd3dGY0NFQmhBSk5RdVFKczQwbDJOYUxOYV9QSmRPdy1tLVVzcG56RVFHMXdzZVBGRHJNOEJFQ0VGUkEtSDVOTTZJeWRURUFhQWV1R21VLW1uNENwWDFmYjlpcEo3QUdra1kyd0lGVjZob1R4dDFoTHFKZWtQcHBKbkdTaGp3SlhfaFhBNTE5UjgxWGZxWHRYM1FCTFBuV2JPMU92c3IwZ3VfQ0VOX05sNlVpY2taZC1wYnpiOU9ZTEhOcVZUTU5fZWVGbGsyUQ?oc=5\" target=\"_blank\">Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3h0RS1ic1JKbzRieVNvWjhjV09DUXJpb1UtODUwdUNaMzc0UlNWbDEtVEczVy14WVpmZ1NkTWtQWDE5VV9INWxwOVpJWU9LRnZXRFBzbnpDMFVGNDg2bHZxeERqa0RPMVhEclB0Rk96NWx2eXQxdXVpa0dzZU1MOWk2cVNYR0x1UTRlaVBVNG0zTS1B?oc=5\" target=\"_blank\">Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
       "lang": "en",
-      "title_zh": "Jamie Dimon warns of '10 times more errors' as companies race to counter AI threats",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0ZZSWxyd3dGY0NFQmhBSk5RdVFKczQwbDJOYU"
+      "title_zh": "Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3h0RS1ic1JKbzRieVNvWjhjV09DUXJpb1UtOD"
     },
     {
-      "title": "What defines modern core banking? Absolute stability and constant evolution",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUJuWlUtcTJhb2V0NlhWUDF1bnQxLWdQYjNkbEpOak55NXZwRGlVb2UycWVvRmJmQTBLSkI5RnJzeGgxVE9JRmJUaDZwOXVid1lKRVJoWXZJdTZVbTcxT3ZtZjhlZzFLWnAyZVVLcDVxUXhHUlF2eENvUlpzeXpxaUhkUFFtbnZyckxaMGNUcXBoa19pcEdmYmNFMVg5ZzlEdzVsY2NBbkl3WV91bHl5VUI3ZVVBYjJnY180TWY0eUdFRGswLUhEVQ?oc=5",
+      "title": "Get Ready for Banks to Collapse, Says Godfather of AI",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjRyWlRURENraVcybFQtSlZZRDFtNEREZmt1NkhBNHQ3cFFZc1VNb1ZaRFdpaHRLUnhwMU00T1IwTmJmZW05b2ZrME9iTkRwa2dHQTBtdVZ0bHZGcFllNmZNUDNtOEVtNWM0cjY2MU5vajNGbkNId2M4aTBqWkR4bHZMd0ExVGJ3empCdUtNT0hhQ3dkcVhuSExMaw?oc=5",
+      "source": "Futurism",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjRyWlRURENraVcybFQtSlZZRDFtNEREZmt1NkhBNHQ3cFFZc1VNb1ZaRFdpaHRLUnhwMU00T1IwTmJmZW05b2ZrME9iTkRwa2dHQTBtdVZ0bHZGcFllNmZNUDNtOEVtNWM0cjY2MU5vajNGbkNId2M4aTBqWkR4bHZMd0ExVGJ3empCdUtNT0hhQ3dkcVhuSExMaw?oc=5\" target=\"_blank\">Get Ready for Banks to Collapse, Says Godfather of AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Futurism</font>",
+      "lang": "en",
+      "title_zh": "Get Ready for Banks to Collapse, Says Godfather of AI",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPZjRyWlRURENraVcybFQtSlZZRDFtNEREZmt1Nk"
+    },
+    {
+      "title": "OCC Seeks Clearer Authority to Police Banks’ Technology Vendors",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnhxYWtra1JmLU1FTUVtTk9PNzB4V2E4aUR0cV85SDVJR3hBRnZMbmJTUDlDLTYzS3B0MTI5N2pOX2hpSnV4dzlyajBQa0dOeVlNemNXNjVuUkxuSTA4bXhWb2xqRThWUGgtU0xEeEJyWjEzSHktR0JPTDdHWUhFUlB4Tm9hYlUwdVFhRDdCQWJrckxIX1hvSkdTOEdvMUU4ckhXZzYzUXhmS3pnLTlId0ducw?oc=5",
+      "source": "PYMNTS.com",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnhxYWtra1JmLU1FTUVtTk9PNzB4V2E4aUR0cV85SDVJR3hBRnZMbmJTUDlDLTYzS3B0MTI5N2pOX2hpSnV4dzlyajBQa0dOeVlNemNXNjVuUkxuSTA4bXhWb2xqRThWUGgtU0xEeEJyWjEzSHktR0JPTDdHWUhFUlB4Tm9hYlUwdVFhRDdCQWJrckxIX1hvSkdTOEdvMUU4ckhXZzYzUXhmS3pnLTlId0ducw?oc=5\" target=\"_blank\">OCC Seeks Clearer Authority to Police Banks’ Technology Vendors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PYMNTS.com</font>",
+      "lang": "en",
+      "title_zh": "OCC Seeks Clearer Authority to Police Banks’ Technology Vendors",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOdnhxYWtra1JmLU1FTUVtTk9PNzB4V2E4aUR0cV"
+    },
+    {
+      "title": "从遗留系统的复杂性到可组合银行业务：云平台工程与 BIAN 如何实现 AI 就绪的银行架构",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUdzRXg0RTVDNnF5WVpkcGVmMjRUTjZsdWtLYTZlcEVBTHdyeFpiSmplSE1vbnJmY3pTZ2lKQW14WjdraVFjekZ3ZTlhUlg4QXdPNGM1c2tQZzBaOE1JNUEyTWlRWmlVc1FFWWdMeVNGSHFvcUtDdkF1empVU0tkcG56MA?oc=5",
+      "source": "IBM",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUdzRXg0RTVDNnF5WVpkcGVmMjRUTjZsdWtLYTZlcEVBTHdyeFpiSmplSE1vbnJmY3pTZ2lKQW14WjdraVFjekZ3ZTlhUlg4QXdPNGM1c2tQZzBaOE1JNUEyTWlRWmlVc1FFWWdMeVNGSHFvcUtDdkF1empVU0tkcG56MA?oc=5\" target=\"_blank\">从遗留系统的复杂性到可组合银行业务：云平台工程与 BIAN 如何实现 AI 就绪的银行架构</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
+      "lang": "zh",
+      "title_zh": "从遗留系统的复杂性到可组合银行业务：云平台工程与 BIAN 如何实现 AI 就绪的银行架构",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNdUdzRXg0RTVDNnF5WVpkcGVmMjRUTjZsdWtLYT"
+    },
+    {
+      "title": "MercadoLibre's Mago AI Assistant Opens a New Fintech Growth Path",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTBTYnd2SEduWS1rdDMwRXlGVExkLU50MUpPcWFkUHlDQlB6SDZoTi10bjZWXzVJS1V4LW5ISml2YjBtVDQyeE95RDZzWDFaREVGR1dwZ3QtVnY5aE5aYm9JTXBxYkgzeGdGdlNxdGEwWC1jZjFNLUdVa1JIQjBHVGFZelpBUWdmTm84NG1jb0pvejl3TnhFdm5ER0FXU1NRYVd3?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTBTYnd2SEduWS1rdDMwRXlGVExkLU50MUpPcWFkUHlDQlB6SDZoTi10bjZWXzVJS1V4LW5ISml2YjBtVDQyeE95RDZzWDFaREVGR1dwZ3QtVnY5aE5aYm9JTXBxYkgzeGdGdlNxdGEwWC1jZjFNLUdVa1JIQjBHVGFZelpBUWdmTm84NG1jb0pvejl3TnhFdm5ER0FXU1NRYVd3?oc=5\" target=\"_blank\">MercadoLibre's Mago AI Assistant Opens a New Fintech Growth Path</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "lang": "en",
+      "title_zh": "MercadoLibre's Mago AI Assistant Opens a New Fintech Growth Path",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTBTYnd2SEduWS1rdDMwRXlGVExkLU50MUpPcW"
+    },
+    {
+      "title": "The AI risk your telemetry won't catch",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOU90RDlfdGtiZG43cC1YQnh4RmhPdmQwVXFkVGFXQjFMZ1FfSmJfTE1MR2hxWjJON0dGVUNBS3ZYeWFST1FCNXRDcXJENnN2WV9TcUlHMExpV3VJTmFiQ3lqNTJyZXpkTkpLUEFLYjhBQ3NndGVzQzAxaGhxX1BWZDY1U1dtY05xWlE?oc=5",
       "source": "FinTech Futures",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUJuWlUtcTJhb2V0NlhWUDF1bnQxLWdQYjNkbEpOak55NXZwRGlVb2UycWVvRmJmQTBLSkI5RnJzeGgxVE9JRmJUaDZwOXVid1lKRVJoWXZJdTZVbTcxT3ZtZjhlZzFLWnAyZVVLcDVxUXhHUlF2eENvUlpzeXpxaUhkUFFtbnZyckxaMGNUcXBoa19pcEdmYmNFMVg5ZzlEdzVsY2NBbkl3WV91bHl5VUI3ZVVBYjJnY180TWY0eUdFRGswLUhEVQ?oc=5\" target=\"_blank\">What defines modern core banking? Absolute stability and constant evolution</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FinTech Futures</font>",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPOU90RDlfdGtiZG43cC1YQnh4RmhPdmQwVXFkVGFXQjFMZ1FfSmJfTE1MR2hxWjJON0dGVUNBS3ZYeWFST1FCNXRDcXJENnN2WV9TcUlHMExpV3VJTmFiQ3lqNTJyZXpkTkpLUEFLYjhBQ3NndGVzQzAxaGhxX1BWZDY1U1dtY05xWlE?oc=5\" target=\"_blank\">The AI risk your telemetry won't catch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FinTech Futures</font>",
       "lang": "en",
-      "title_zh": "What defines modern core banking? Absolute stability and constant evolution",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZUJuWlUtcTJhb2V0NlhWUDF1bnQxLWdQYjNkbE"
+      "title_zh": "The AI risk your telemetry won't catch",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPOU90RDlfdGtiZG43cC1YQnh4RmhPdmQwVXFkVG"
     },
     {
-      "title": "纽约要求银行、金融科技等企业披露面向客户的智能体AI部署情况",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NMElXOXBKbWZXWWZRLU9vTDNMSjJKM1RwMy1LVURwTHZjQjBaRnNsV2tsQlBlckdWS2Q3Qjh6Uy1nRk1YR18wcUc3Vi1sRDhCVFJFby1EMG92YVN3ZUdleUY2OA?oc=5",
-      "source": "移动支付网",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NMElXOXBKbWZXWWZRLU9vTDNMSjJKM1RwMy1LVURwTHZjQjBaRnNsV2tsQlBlckdWS2Q3Qjh6Uy1nRk1YR18wcUc3Vi1sRDhCVFJFby1EMG92YVN3ZUdleUY2OA?oc=5\" target=\"_blank\">纽约要求银行、金融科技等企业披露面向客户的智能体AI部署情况</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">移动支付网</font>",
+      "title": "汇正财经荣获长三角金融科技大赛双奖，“小鲸·知几”AI投顾服务平台隆重亮相",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45NzZIbjVVdnc5dXEwenZSZjhQdzhFX0xwMVIwSk53V0Y0Rm84b0R3eVBGdVpSbGhFNW92eDB5UzBDbC1ja0hqVmhyTEhVX1NSY01pVVk1ZktDNE9wQVZjSUpBdW9vVUtlRmpyN2ZOUQ?oc=5",
+      "source": "央广财经",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE45NzZIbjVVdnc5dXEwenZSZjhQdzhFX0xwMVIwSk53V0Y0Rm84b0R3eVBGdVpSbGhFNW92eDB5UzBDbC1ja0hqVmhyTEhVX1NSY01pVVk1ZktDNE9wQVZjSUpBdW9vVUtlRmpyN2ZOUQ?oc=5\" target=\"_blank\">汇正财经荣获长三角金融科技大赛双奖，“小鲸·知几”AI投顾服务平台隆重亮相</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">央广财经</font>",
       "lang": "zh",
-      "title_zh": "纽约要求银行、金融科技等企业披露面向客户的智能体AI部署情况",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NMElXOXBKbWZXWWZRLU9vTDNMSjJKM1RwMy1LVU"
+      "title_zh": "汇正财经荣获长三角金融科技大赛双奖，“小鲸·知几”AI投顾服务平台隆重亮相",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE45NzZIbjVVdnc5dXEwenZSZjhQdzhFX0xwMVIwSk"
     },
     {
-      "title": "金融科技创新应用声明书：基于AI大模型的移动端贷前展业服务",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tbzhQdm12Ymg4UU5fQ05MejZzcXhCUndtZl9CNGV0cFFqa3NKdFFPUVJwYUxMNHU0VjlhSVZhMERoQ1M1cHRQVUEtUFpDQWlDR1ZERS1vSy1ycU1DbEJtRDI1OWQ2bkFU?oc=5",
-      "source": "移动支付网",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tbzhQdm12Ymg4UU5fQ05MejZzcXhCUndtZl9CNGV0cFFqa3NKdFFPUVJwYUxMNHU0VjlhSVZhMERoQ1M1cHRQVUEtUFpDQWlDR1ZERS1vSy1ycU1DbEJtRDI1OWQ2bkFU?oc=5\" target=\"_blank\">金融科技创新应用声明书：基于AI大模型的移动端贷前展业服务</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">移动支付网</font>",
-      "lang": "zh",
-      "title_zh": "金融科技创新应用声明书：基于AI大模型的移动端贷前展业服务",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tbzhQdm12Ymg4UU5fQ05MejZzcXhCUndtZl9CNG"
-    },
-    {
-      "title": "US banks face pushback on efforts to shift liability for AI agents to consumers",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEVLVzFYdGJNb21SWG42RTVPTkk1M3I0ZzQ1ZE9TVlRBS19xNm1zQWlhdkhXUlZZeXBQOUlqd2tJbUpMLS1iRVpFcE5kUk1Fb1NRcXlaZ0xxSmY5Sk1RRWpCbEZETVdjbzl1MzFjNzlhd0lsLTlHYnJVT0JuWnhiOTBESklhR292WldSdWRsTWZJZUxDT3VHRDBMOUNhZTlpUGFHNzhwNmwyWmJ6VEZrWVZoa2E4endzS01PcmpUZw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEVLVzFYdGJNb21SWG42RTVPTkk1M3I0ZzQ1ZE9TVlRBS19xNm1zQWlhdkhXUlZZeXBQOUlqd2tJbUpMLS1iRVpFcE5kUk1Fb1NRcXlaZ0xxSmY5Sk1RRWpCbEZETVdjbzl1MzFjNzlhd0lsLTlHYnJVT0JuWnhiOTBESklhR292WldSdWRsTWZJZUxDT3VHRDBMOUNhZTlpUGFHNzhwNmwyWmJ6VEZrWVZoa2E4endzS01PcmpUZw?oc=5\" target=\"_blank\">US banks face pushback on efforts to shift liability for AI agents to consumers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "lang": "en",
-      "title_zh": "US banks face pushback on efforts to shift liability for AI agents to consumers",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEVLVzFYdGJNb21SWG42RTVPTkk1M3I0ZzQ1ZE"
-    },
-    {
-      "title": "The costly mistake of choosing all-in or no AI in compliance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHVYV0swRzdlNk8wZ1FDbXVQVUVpcU9pRTNCMGN3eUJqZlJOVFlPeExRM1pROXZTVmp5UkM5WjRNWDFOX0M1aVJ3NTNnRkpTNVgwTGpXanNYYjEycmhBZ1JGS19lUGNtUVctcVQtb3pBZWNKak1fanpxeGpFVWhLUlZzVkFDbW0wUDNKTEhiTldHWGJtd0RHTWtxYw?oc=5",
+      "title": "Gain lands $150m to take private markets AI into the US",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSkY0NzdqQldkMFhMSFVZVlZrZWEzMjVnb1JWbHJsR3hHcGVneDBxWEhaVHJtSzdNOWU4dWZUcVF2aUNuZzZIazVUVmRicGRPWk80RFZod3N5YTgzWTlXRjZjZmFHbHdsYi02QzlybXhfbmd3UTlicDdqUUh2TFpyZUFHdXNZRmd5MFgtYUFCMXdlMlk?oc=5",
       "source": "FinTech Global",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHVYV0swRzdlNk8wZ1FDbXVQVUVpcU9pRTNCMGN3eUJqZlJOVFlPeExRM1pROXZTVmp5UkM5WjRNWDFOX0M1aVJ3NTNnRkpTNVgwTGpXanNYYjEycmhBZ1JGS19lUGNtUVctcVQtb3pBZWNKak1fanpxeGpFVWhLUlZzVkFDbW0wUDNKTEhiTldHWGJtd0RHTWtxYw?oc=5\" target=\"_blank\">The costly mistake of choosing all-in or no AI in compliance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FinTech Global</font>",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOSkY0NzdqQldkMFhMSFVZVlZrZWEzMjVnb1JWbHJsR3hHcGVneDBxWEhaVHJtSzdNOWU4dWZUcVF2aUNuZzZIazVUVmRicGRPWk80RFZod3N5YTgzWTlXRjZjZmFHbHdsYi02QzlybXhfbmd3UTlicDdqUUh2TFpyZUFHdXNZRmd5MFgtYUFCMXdlMlk?oc=5\" target=\"_blank\">Gain lands $150m to take private markets AI into the US</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FinTech Global</font>",
       "lang": "en",
-      "title_zh": "The costly mistake of choosing all-in or no AI in compliance",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHVYV0swRzdlNk8wZ1FDbXVQVUVpcU9pRTNCMG"
+      "title_zh": "Gain lands $150m to take private markets AI into the US",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOSkY0NzdqQldkMFhMSFVZVlZrZWEzMjVnb1JWbH"
     },
     {
-      "title": "AI领航建功新程：2026年上海金融系统“人工智能”大赛决赛在沪举办",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lTW5rS3FvNVVpWHAtUWV3ejdkcDlrU3BxTlZMSkt6OG9vbGpkX2M2NlpaSHptc1AxMzJ4S0JUTzFnWi1XQkNBWGFVaERuYXc2XzFULTlDdkkxRERQV3pOVzBsR0V6YzRxSWw5cXA4dEs?oc=5",
-      "source": "新浪网",
-      "published": "2026-12-07",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5lTW5rS3FvNVVpWHAtUWV3ejdkcDlrU3BxTlZMSkt6OG9vbGpkX2M2NlpaSHptc1AxMzJ4S0JUTzFnWi1XQkNBWGFVaERuYXc2XzFULTlDdkkxRERQV3pOVzBsR0V6YzRxSWw5cXA4dEs?oc=5\" target=\"_blank\">AI领航建功新程：2026年上海金融系统“人工智能”大赛决赛在沪举办</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">新浪网</font>",
-      "lang": "zh",
-      "title_zh": "AI领航建功新程：2026年上海金融系统“人工智能”大赛决赛在沪举办",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5lTW5rS3FvNVVpWHAtUWV3ejdkcDlrU3BxTlZMSk"
-    },
-    {
-      "title": "Quantum threat strikes fear into the heart of finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjZGdWV4c3ktQzFmTTFXU3B1YkVxM3FBMzVVdzJaaERoU2FTVzNadTZlQnQ0LVdkRkRGdGJ1c1JXWDZFakl2LVdRR2s0UHpaemdtcHF1V0tpV1piNDh3N0tTZFhwY21TUXdmUHZpNTJIWG9kWm1ueVp2U3dBNlpTNnNKSTQ3Z3g5Vlp3QW1wcklnUQ?oc=5",
-      "source": "POLITICO.eu",
-      "published": "2026-12-06",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjZGdWV4c3ktQzFmTTFXU3B1YkVxM3FBMzVVdzJaaERoU2FTVzNadTZlQnQ0LVdkRkRGdGJ1c1JXWDZFakl2LVdRR2s0UHpaemdtcHF1V0tpV1piNDh3N0tTZFhwY21TUXdmUHZpNTJIWG9kWm1ueVp2U3dBNlpTNnNKSTQ3Z3g5Vlp3QW1wcklnUQ?oc=5\" target=\"_blank\">Quantum threat strikes fear into the heart of finance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">POLITICO.eu</font>",
-      "lang": "en",
-      "title_zh": "Quantum threat strikes fear into the heart of finance",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOVjZGdWV4c3ktQzFmTTFXU3B1YkVxM3FBMzVVdz"
-    },
-    {
-      "title": "Everyday investors dump most stocks in a decade, save for 2 AI giants",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFQa3R5MUNLM0pySlRZdHZnQkhPajRkTFUxQU96eTBHNTZYaWMzc1FtSEJ6YjJfdm9lMzlUSTd1VUs2UFcxVzU0VjRGaDdscjItSlg0a1BMaWl4M29UOGo0eEhleDZiSFpPdU1tdlNrczI0UFFGOFI3ZERwMW53WkZqbTZvRnJUdlBzS3ZWQkpRUjNOUXloQkxTeTNIb2hIcHBUZWJBcXFaVlVfN2JmdDc0MFRtS2s?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-06",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFQa3R5MUNLM0pySlRZdHZnQkhPajRkTFUxQU96eTBHNTZYaWMzc1FtSEJ6YjJfdm9lMzlUSTd1VUs2UFcxVzU0VjRGaDdscjItSlg0a1BMaWl4M29UOGo0eEhleDZiSFpPdU1tdlNrczI0UFFGOFI3ZERwMW53WkZqbTZvRnJUdlBzS3ZWQkpRUjNOUXloQkxTeTNIb2hIcHBUZWJBcXFaVlVfN2JmdDc0MFRtS2s?oc=5\" target=\"_blank\">Everyday investors dump most stocks in a decade, save for 2 AI giants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
-      "lang": "en",
-      "title_zh": "Everyday investors dump most stocks in a decade, save for 2 AI giants",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFQa3R5MUNLM0pySlRZdHZnQkhPajRkTFUxQU"
-    },
-    {
-      "title": "Senator Mark Warner Calls Nvidia “the Central Bank of AI Finance.” Here’s What It Has Guaranteed",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1ZPeVMzNl9saXVldHdQUVZ6b1Y2SlNZRDctR29MbWhfLW5xUDRjQXhfWVM3OHNLS2dFRGVkd0t1Q2tQR2s1a0R3NVFGZWU4cF9KMkllTnFMT09OWUZLQzk0NnFIc25MbXFfZGVEdFVwM09mZktjbFdwNEdhQmZfUmxpV1FCd1piLXZ5T2NYODRLOEItWEhIMnVDY1FvVGxlWlNSelhROFdmaFpWTHZBLTkzeThqU052RUE?oc=5",
-      "source": "TIKR.com",
-      "published": "2026-12-05",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1ZPeVMzNl9saXVldHdQUVZ6b1Y2SlNZRDctR29MbWhfLW5xUDRjQXhfWVM3OHNLS2dFRGVkd0t1Q2tQR2s1a0R3NVFGZWU4cF9KMkllTnFMT09OWUZLQzk0NnFIc25MbXFfZGVEdFVwM09mZktjbFdwNEdhQmZfUmxpV1FCd1piLXZ5T2NYODRLOEItWEhIMnVDY1FvVGxlWlNSelhROFdmaFpWTHZBLTkzeThqU052RUE?oc=5\" target=\"_blank\">Senator Mark Warner Calls Nvidia “the Central Bank of AI Finance.” Here’s What It Has Guaranteed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TIKR.com</font>",
-      "lang": "en",
-      "title_zh": "Senator Mark Warner Calls Nvidia “the Central Bank of AI Finance.” Here’s What It Has Guaranteed",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1ZPeVMzNl9saXVldHdQUVZ6b1Y2SlNZRDctR2"
-    },
-    {
-      "title": "鲁班AI Agent首次亮相新加坡金融科技节",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpaUZQdzh2NUEzWjdlc1VZRlh2YXFwSV9HSWZBZlg2cTBDWlFfRklOZ2FmQXlneGQ2TjdHSjFXUi1wSmJXUEt3UVJzTmp6VlBndWVkcXk2cDhaak4xYWRfN3JtMUZ6bmdHZXRJUkQwV2E?oc=5",
-      "source": "中国科技网",
-      "published": "2026-12-05",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBpaUZQdzh2NUEzWjdlc1VZRlh2YXFwSV9HSWZBZlg2cTBDWlFfRklOZ2FmQXlneGQ2TjdHSjFXUi1wSmJXUEt3UVJzTmp6VlBndWVkcXk2cDhaak4xYWRfN3JtMUZ6bmdHZXRJUkQwV2E?oc=5\" target=\"_blank\">鲁班AI Agent首次亮相新加坡金融科技节</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国科技网</font>",
-      "lang": "zh",
-      "title_zh": "鲁班AI Agent首次亮相新加坡金融科技节",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBpaUZQdzh2NUEzWjdlc1VZRlh2YXFwSV9HSWZBZl"
-    },
-    {
-      "title": "Fintech and Fraud",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lSUhsRXFDMXVxU3BuSjV1TmstSFF1UU1MbU1jLUtxZWJWVlktWFJJYlNBSGkwVG9qVjRVX2VHaXhHQ1BKcHp5aGNYTzBMSzk4RzlFMmFxVU5QSjEyQ3Vaa3hPa0FFa25qY3drYnZtcnIwRGYzaTg3ZnJB?oc=5",
-      "source": "Banking Exchange",
-      "published": "2026-12-04",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9lSUhsRXFDMXVxU3BuSjV1TmstSFF1UU1MbU1jLUtxZWJWVlktWFJJYlNBSGkwVG9qVjRVX2VHaXhHQ1BKcHp5aGNYTzBMSzk4RzlFMmFxVU5QSjEyQ3Vaa3hPa0FFa25qY3drYnZtcnIwRGYzaTg3ZnJB?oc=5\" target=\"_blank\">Fintech and Fraud</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Banking Exchange</font>",
-      "lang": "en",
-      "title_zh": "Fintech and Fraud",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9lSUhsRXFDMXVxU3BuSjV1TmstSFF1UU1MbU1jLU"
-    },
-    {
-      "title": "2026金融科技大会在雄安新区举办",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOenZycGdQQTIzZDBRZ0gwTzZCMVZKTC1SSVlHM3dWYW8zS2dENWl1cFNfbVg3bGRxQ1puVzZ0R0gwRnExU2ZtNzFzcVAyOUQtZk0xUXR4M1doY1NFVm12VUotdVk3UFNDdUwzS2dmdVZYcmlyeGYxYWpqUFlvRVhTdg?oc=5",
-      "source": "中国雄安官网",
-      "published": "2026-12-04",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOenZycGdQQTIzZDBRZ0gwTzZCMVZKTC1SSVlHM3dWYW8zS2dENWl1cFNfbVg3bGRxQ1puVzZ0R0gwRnExU2ZtNzFzcVAyOUQtZk0xUXR4M1doY1NFVm12VUotdVk3UFNDdUwzS2dmdVZYcmlyeGYxYWpqUFlvRVhTdg?oc=5\" target=\"_blank\">2026金融科技大会在雄安新区举办</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国雄安官网</font>",
-      "lang": "zh",
-      "title_zh": "2026金融科技大会在雄安新区举办",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOenZycGdQQTIzZDBRZ0gwTzZCMVZKTC1SSVlHM3"
-    },
-    {
-      "title": "央行将稳妥推进人工智能在金融领域应用_公告提示_首都之窗",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHQkcwX3B4d0JIX0Jmd0ZLNnhQTjdUdTFyNkRxWmQ0UTVOYVhLZmVEOFZFdkNYbUtyU01rM3lmREFiRUFaUzJUaDlPQk1yVHJxRzB4c05NQjdZNWNsMW1QWTBaMFphNGs4TXpWX2QzblV2MWhNRG5nelgtdw?oc=5",
-      "source": "北京市人民政府门户网站",
-      "published": "2026-12-04",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBHQkcwX3B4d0JIX0Jmd0ZLNnhQTjdUdTFyNkRxWmQ0UTVOYVhLZmVEOFZFdkNYbUtyU01rM3lmREFiRUFaUzJUaDlPQk1yVHJxRzB4c05NQjdZNWNsMW1QWTBaMFphNGs4TXpWX2QzblV2MWhNRG5nelgtdw?oc=5\" target=\"_blank\">央行将稳妥推进人工智能在金融领域应用_公告提示_首都之窗</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北京市人民政府门户网站</font>",
-      "lang": "zh",
-      "title_zh": "央行将稳妥推进人工智能在金融领域应用_公告提示_首都之窗",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBHQkcwX3B4d0JIX0Jmd0ZLNnhQTjdUdTFyNkRxWm"
-    },
-    {
-      "title": "央行发声推进AI金融！金融科技ETF“霸榜”，相关ETF怎么选？",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qbGd6aDJ6SzJrWUNQVFp3WGpkcTJXc2QxY3h4SUxfWTZiN2ZyRV9qZ3huUExDSW9KUjNkSHNLZVVkTXo3VkxDTFNMSTg4R2dj?oc=5",
-      "source": "Sohu",
-      "published": "2026-12-03",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qbGd6aDJ6SzJrWUNQVFp3WGpkcTJXc2QxY3h4SUxfWTZiN2ZyRV9qZ3huUExDSW9KUjNkSHNLZVVkTXo3VkxDTFNMSTg4R2dj?oc=5\" target=\"_blank\">央行发声推进AI金融！金融科技ETF“霸榜”，相关ETF怎么选？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sohu</font>",
-      "lang": "zh",
-      "title_zh": "央行发声推进AI金融！金融科技ETF“霸榜”，相关ETF怎么选？",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qbGd6aDJ6SzJrWUNQVFp3WGpkcTJXc2QxY3h4SU"
-    },
-    {
-      "title": "Top Fintech Stocks Poised to Ride the AI and Digital Innovation Wave",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUFl4azBmNkZOemlJV2l0Q2R1VWZBNHVvZEdkQWxsZmtYLXpXRGFfdm1mVFdiZ19DbnVqY1MzNktfdG1IM1RxMVMyLVRtOVFDNEtvaGctZFpPa3NjNVpwMVpyUmJxSWwwVDU1MWJKMVctQ2E5bFZSb3E5dVpKUXlrRGVpS1BleDZFZkZWendEbV9aMU5uNVZ0S2xDSQ?oc=5",
+      "title": "3 Canadian AI Stocks With Revenue Growth Up To 105%",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFRpaVBEaTFRUGV6Ri1SZEJ6OTBfTW11NHlQaHFlUkxkWURYYk1BQ1BRUDVpcXRHTlowbFdHZGhWODVqb2NkekpleERSeVRPcmNlYWFQMVc3N0tSZUJ5LXl6dFVMOExmcHd0MFhlS3JMeHczQUV1MzBESEp4UGpIcDRHYld3dkhFX3FyVHZvY0ZHcmFfOUxB?oc=5",
       "source": "Yahoo Finance",
-      "published": "2026-12-03",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOUFl4azBmNkZOemlJV2l0Q2R1VWZBNHVvZEdkQWxsZmtYLXpXRGFfdm1mVFdiZ19DbnVqY1MzNktfdG1IM1RxMVMyLVRtOVFDNEtvaGctZFpPa3NjNVpwMVpyUmJxSWwwVDU1MWJKMVctQ2E5bFZSb3E5dVpKUXlrRGVpS1BleDZFZkZWendEbV9aMU5uNVZ0S2xDSQ?oc=5\" target=\"_blank\">Top Fintech Stocks Poised to Ride the AI and Digital Innovation Wave</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-14",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFRpaVBEaTFRUGV6Ri1SZEJ6OTBfTW11NHlQaHFlUkxkWURYYk1BQ1BRUDVpcXRHTlowbFdHZGhWODVqb2NkekpleERSeVRPcmNlYWFQMVc3N0tSZUJ5LXl6dFVMOExmcHd0MFhlS3JMeHczQUV1MzBESEp4UGpIcDRHYld3dkhFX3FyVHZvY0ZHcmFfOUxB?oc=5\" target=\"_blank\">3 Canadian AI Stocks With Revenue Growth Up To 105%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
       "lang": "en",
-      "title_zh": "Top Fintech Stocks Poised to Ride the AI and Digital Innovation Wave",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOUFl4azBmNkZOemlJV2l0Q2R1VWZBNHVvZEdkQW"
+      "title_zh": "3 Canadian AI Stocks With Revenue Growth Up To 105%",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOcFRpaVBEaTFRUGV6Ri1SZEJ6OTBfTW11NHlQaH"
     },
     {
-      "title": "中国人民银行行长潘功胜：将进一步完善人工智能企业融资支持体系",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcV9aaEJ6eVVqNFRJbWw5UnlyMkt6UzVtamYzRzhHZ1VSZjdfT1ZEcWdBQmZDUWUxQ0N0VGlibGlFcC1rY1BSVjRreHZYMy0wUUtmWndfckFSTlVFaDFsSG5XcnczdUwzc0QzTHJzZVNrTEowS092RU8xSnI3cUVLQ1JxXzNqMm5SQ3lwWTVCdw?oc=5",
-      "source": "21财经",
-      "published": "2026-12-03",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQcV9aaEJ6eVVqNFRJbWw5UnlyMkt6UzVtamYzRzhHZ1VSZjdfT1ZEcWdBQmZDUWUxQ0N0VGlibGlFcC1rY1BSVjRreHZYMy0wUUtmWndfckFSTlVFaDFsSG5XcnczdUwzc0QzTHJzZVNrTEowS092RU8xSnI3cUVLQ1JxXzNqMm5SQ3lwWTVCdw?oc=5\" target=\"_blank\">中国人民银行行长潘功胜：将进一步完善人工智能企业融资支持体系</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">21财经</font>",
+      "title": "Claude Personal Finance Is Easy to Use. Is It Worth It?",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2FNOE5hdjVGMm9IWWtEY1JSWU5DX1BDNzA3TzhhUlZ1UEIxUm5XeE5scW5mUjctb00wNG9zMkt0a2Y2Q09MUHBtUXl0Nmdsb0JLQlpyekUwOUF2d1l1Y2E3aWlBNVp6ZHhWNmVzWC1kNkFvVGlwc3RzUEE0R3lrdndVN1dramY1SFZfaDlTRlVZanA1NjEtUDNYSVNxVmRjbHlkZzZXUkphSlE?oc=5",
+      "source": "Bloomberg",
+      "published": "2026-12-12",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2FNOE5hdjVGMm9IWWtEY1JSWU5DX1BDNzA3TzhhUlZ1UEIxUm5XeE5scW5mUjctb00wNG9zMkt0a2Y2Q09MUHBtUXl0Nmdsb0JLQlpyekUwOUF2d1l1Y2E3aWlBNVp6ZHhWNmVzWC1kNkFvVGlwc3RzUEE0R3lrdndVN1dramY1SFZfaDlTRlVZanA1NjEtUDNYSVNxVmRjbHlkZzZXUkphSlE?oc=5\" target=\"_blank\">Claude Personal Finance Is Easy to Use. Is It Worth It?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+      "lang": "en",
+      "title_zh": "Claude Personal Finance Is Easy to Use. Is It Worth It?",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2FNOE5hdjVGMm9IWWtEY1JSWU5DX1BDNzA3Tz"
+    },
+    {
+      "title": "AI重塑人力资源，科技焕新金融",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QZV9tdTY2TkRscDBrNm00ZjQ0MzlueUJZM0Z4bkg3NjhzOXk4NFRsTE9WZ1BpTFlvQ0p3MDZNLVYwZk80Nzc3QTkyRE55NEdQRUxUSEVNS3F1dw?oc=5",
+      "source": "上观新闻",
+      "published": "2026-12-11",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QZV9tdTY2TkRscDBrNm00ZjQ0MzlueUJZM0Z4bkg3NjhzOXk4NFRsTE9WZ1BpTFlvQ0p3MDZNLVYwZk80Nzc3QTkyRE55NEdQRUxUSEVNS3F1dw?oc=5\" target=\"_blank\">AI重塑人力资源，科技焕新金融</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">上观新闻</font>",
       "lang": "zh",
-      "title_zh": "中国人民银行行长潘功胜：将进一步完善人工智能企业融资支持体系",
-      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQcV9aaEJ6eVVqNFRJbWw5UnlyMkt6UzVtamYzRz"
+      "title_zh": "AI重塑人力资源，科技焕新金融",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QZV9tdTY2TkRscDBrNm00ZjQ0MzlueUJZM0Z4bk"
+    },
+    {
+      "title": "AI金融科技企业Rogo完成4亿美元E轮融资 估值达37.5亿美元",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fSUZ6Z0hPX1k5X3dYNzZmZE11UFc2Zjd2c0twek9ONC1pcjFsRE81dmJLaFFjMks5cldwc0FPZy1zeHduVHVXSg?oc=5",
+      "source": "品玩",
+      "published": "2026-12-11",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fSUZ6Z0hPX1k5X3dYNzZmZE11UFc2Zjd2c0twek9ONC1pcjFsRE81dmJLaFFjMks5cldwc0FPZy1zeHduVHVXSg?oc=5\" target=\"_blank\">AI金融科技企业Rogo完成4亿美元E轮融资 估值达37.5亿美元</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">品玩</font>",
+      "lang": "zh",
+      "title_zh": "AI金融科技企业Rogo完成4亿美元E轮融资 估值达37.5亿美元",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fSUZ6Z0hPX1k5X3dYNzZmZE11UFc2Zjd2c0twek"
+    },
+    {
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm83VDEyZ1Axc2d2Z3hhNm1NMzlGN3FqeVQtVExmaVNaQ3FLTVdFWERGZGpKeW9mV0VPWmwybVc4Um5vdmkyTzVTQjVwTXZNU2JabVBzOWlpbk1MNEdsRWVIeUN5X0dzbkFTdnZKZno4cklhandRX1pmT0F6WDJFalI3QjBVZlRjSWt1Y0NPSUFJOHVFTUpUaVRadnFUU1llRFJJNlZ0U2lYZw?oc=5",
+      "source": "TechCrunch",
+      "published": "2026-12-10",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm83VDEyZ1Axc2d2Z3hhNm1NMzlGN3FqeVQtVExmaVNaQ3FLTVdFWERGZGpKeW9mV0VPWmwybVc4Um5vdmkyTzVTQjVwTXZNU2JabVBzOWlpbk1MNEdsRWVIeUN5X0dzbkFTdnZKZno4cklhandRX1pmT0F6WDJFalI3QjBVZlRjSWt1Y0NPSUFJOHVFTUpUaVRadnFUU1llRFJJNlZ0U2lYZw?oc=5\" target=\"_blank\">AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+      "lang": "en",
+      "title_zh": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "ai_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm83VDEyZ1Axc2d2Z3hhNm1NMzlGN3FqeVQtVE"
     }
   ]
 }
